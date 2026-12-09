@@ -9,9 +9,9 @@ Plusieurs éléments indiquent que le projet ne s'est pas déroulé comme prévu
 - De nombreuses tâches ont commencé ou se sont terminées en retard.
 - Certaines tâches sont encore inachevées.
 - Les durées réelles dépassent les durées estimées.
-- Le budget prévisionnel était de 70 800, tandis que le coût réel a atteint 154 800.
+- Le budget prévisionnel était de 70 800 €, tandis que le coût réel a atteint 154 800 €.
 
-Le projet a dépassé son budget initial de 84 000,
+Le projet a dépassé son budget initial de 84 000 €,
 ce qui représente un dépassement budgétaire d'environ 118,6 %.
 
 
@@ -27,8 +27,8 @@ Les trois phases du projet ont rencontré des imprévus :
   et la mise en place du support.
 
 La phase de lancement a été proportionnellement la plus
-touchée, avec un coût estimé de 15 600 et un coût réel
-de 48 000, soit un dépassement budgétaire de 207,7 %.
+touchée, avec un coût estimé de 15 600 € et un coût réel
+de 48 000€, soit un dépassement budgétaire de 207,7 %.
 
 
 ### 3. Ces imprévus ont-ils eu des conséquences sur d'autres parties du projet ?
