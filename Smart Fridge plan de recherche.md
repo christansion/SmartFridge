@@ -1,6 +1,6 @@
 # Smart Fridge : plan de recherche
 
-*Version 0.2 (brouillon) · 14 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Statut : brouillon*
+*Version 1.0 (finalisé) · 14 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Statut : finalisé*
 
 Ce plan décrit les études à mener pendant la phase préparatoire du projet Smart Fridge de Homitech, du 4 janvier au 31 mars 2027, pour répondre aux trois questions du comité : besoin utilisateur, sens économique, faisabilité. Il définit pour chaque étude son objectif, sa méthode, son responsable et son livrable attendu, et le relie aux tâches du diagramme de Gantt. Les études sont décrites ici et ne sont pas réalisées à ce stade.
 
@@ -125,8 +125,9 @@ La recherche doit permettre au comité de direction de prendre la décision Go /
 
 ## 9. Liens vers les autres documents
 
-- Document de cadrage : \[lien\]
-- Feuille de route de haut niveau : \[lien\]
-- Diagramme de Gantt : \[lien\]
-- Liste des ressources et budget prévisionnel : \[lien\]
-- Registre des risques : \[lien\]
+- [Document de cadrage](https://claude.ai/artifact/4t8QxWkn8SiNhYQ4gNcRsg)
+- [Feuille de route de haut niveau](https://claude.ai/artifact/DhHZra5MCgbcMC1eGVWfZk)
+- Diagramme de Gantt
+- Liste des ressources et budget prévisionnel
+- [Registre des risques](https://claude.ai/artifact/RfT1Zg91NigFyUo3JkqNin)
+- [Plan de management de projet](https://claude.ai/artifact/3a1ZD7G8oVhKoTHbzHVE7W)

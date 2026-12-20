@@ -1,6 +1,6 @@
 # Smart Fridge : communication interne à l’équipe projet
 
-*Version 0.2 (brouillon) · 18 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Destinataires : équipe projet Homitech*
+*Version 1.0 (finalisé) · 18 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Destinataires : équipe projet Homitech*
 
 **Objet : lancement du projet Smart Fridge, objectifs et organisation**
 
@@ -33,15 +33,15 @@ La phase 2 ne démarre que si le comité décide un go le 31 mars 2027. Le proje
 
 ## Qui fait quoi pendant la phase 1
 
-| Rôle | Responsabilités principales | Tâches du Gantt | Personne |
-| --- | --- | --- | --- |
-| Chef de projet | Pilotage, planning, ressources, budget, risques, communication à la direction | 1.1, 1.2, 1.7, 1.8 | \[Nom\] |
-| Analyste de marché | Études de marché et de concurrence | 1.3, 1.5 | \[Nom\] |
-| Chercheur UX | Étude des utilisateurs | 1.4 | \[Nom\] |
-| Responsable technique | Faisabilité technique et réglementaire | 1.6 | \[Nom\] |
-| Responsable conformité | Appui sur les exigences réglementaires | 1.6 | \[Nom\] |
-| Responsable produit | Prépare les spécifications de la phase 2 | 2.1, à partir du 1er avril | \[Nom\] |
-| Comité de direction | Décision Go / No Go | 1.9 | / |
+| Rôle | Responsabilités principales | Tâches du Gantt |
+| --- | --- | --- |
+| Chef de projet | Pilotage, planning, ressources, budget, risques, communication à la direction | 1.1, 1.2, 1.7, 1.8 |
+| Analyste de marché | Études de marché et de concurrence | 1.3, 1.5 |
+| Chercheur UX | Étude des utilisateurs | 1.4 |
+| Responsable technique | Faisabilité technique et réglementaire | 1.6 |
+| Responsable conformité | Appui sur les exigences réglementaires | 1.6 |
+| Responsable produit | Prépare les spécifications de la phase 2 | 2.1, à partir du 1er avril |
+| Comité de direction | Décision Go / No Go | 1.9 |
 
 Les autres profils (ingénieurs, marketing, commercial, service client, industrialisation) rejoignent le projet dans les phases 2 et 3. Tous sont décrits dans le document Profils et compétences.
 
@@ -50,8 +50,8 @@ Les autres profils (ingénieurs, marketing, commercial, service client, industri
 - **Documents :** une série de documents liés, centrée sur un plan de management de projet léger qui renvoie vers le document de cadrage, le plan de recherche, la feuille de route, le diagramme de Gantt, les profils et compétences, la liste des ressources, le budget prévisionnel et le registre des risques.
 - **Versionnement :** tous les documents sont dans un dépôt partagé. Chaque modification est faite dans un commit clair, afin de rendre les changements faciles à identifier.
 - **Cohérence :** tout changement de planning, de budget ou de risque est reporté dans les documents concernés, par exemple un nouveau risque qui modifie le Gantt et le budget.
-- **Points d’avancement :** \[un point court chaque semaine, jour et heure à fixer\], avec revue du registre des risques toutes les \[deux semaines\].
-- **Outils :** \[outil de suivi des tâches\], \[outil de messagerie\], \[dépôt de documents\].
+- **Points d’avancement :** chaque lundi à 10 h, avec revue du registre des risques toutes les deux semaines.
+- **Outils :** GitHub Projects (suivi des tâches), Microsoft Teams (messagerie), GitHub (dépôt de documents).
 
 ## Ce que j’attends de vous
 
@@ -62,7 +62,7 @@ Les autres profils (ingénieurs, marketing, commercial, service client, industri
 
 ## Prochaines étapes
 
-- Atelier de lancement du projet : \[date\], pendant la semaine du 4 janvier 2027.
+- Atelier de lancement du projet : 11 janvier 2027.
 - Achat du matériel informatique et formation de démarrage : du 4 au 15 janvier 2027.
 - Lancement des études de marché, de concurrence et des utilisateurs : 18 janvier 2027.
 - Décision Go / No Go : 31 mars 2027.
@@ -71,4 +71,4 @@ N’hésitez pas à me contacter pour toute question ou suggestion. Votre regard
 
 Cordialement,
 
-&#91;Nom du chef de projet\]
+L’équipe de gestion du projet Smart Fridge

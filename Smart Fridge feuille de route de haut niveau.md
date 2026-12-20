@@ -1,6 +1,6 @@
 # Smart Fridge : feuille de route de haut niveau
 
-*Version 0.2 (brouillon) · 15 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Statut : brouillon*
+*Version 1.0 (finalisé) · 15 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Statut : finalisé*
 
 Cette feuille de route décrit les grandes étapes de la phase préparatoire du projet Smart Fridge de Homitech, du 4 janvier au 31 mars 2027, leur ordre et leurs dépendances. Elle se concentre sur ce qu’il faut clarifier et sur ce qu’il faut valider en premier. Les dates proviennent du diagramme de Gantt, qui reste la référence du planning détaillé.
 

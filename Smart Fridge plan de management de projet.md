@@ -1,6 +1,6 @@
 # Smart Fridge : plan de management de projet (document maître)
 
-*Version 0.1 (brouillon) · 18 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Statut : brouillon*
+*Version 1.0 (finalisé) · 18 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Statut : finalisé*
 
 Ce document maître décrit comment le projet Smart Fridge de Homitech est organisé, piloté et contrôlé. Il reste volontairement léger : il explique l’approche globale et renvoie vers les documents spécialisés, qui forment avec lui un ensemble cohérent. Tous ces documents sont itératifs et mis à jour dès qu’une information, une contrainte ou un écart apparaît.
 
@@ -50,8 +50,8 @@ Le point de décision le plus structurant est le Go / No Go du 31 mars 2027. Ava
 | Chef de projet | Coordonne les équipes, suit délais, ressources et budget, gère les risques, tient les documents à jour, rend compte au comité |
 | Responsables de domaine (analyste de marché, chercheur UX, responsable technique, responsable produit, responsable conformité) | Réalisent les études et livrables de leur domaine, signalent écarts et risques |
 
-- **Reporting au comité :** \[fréquence et format\].
-- **Points d’avancement de l’équipe :** \[fréquence, jour et heure\].
+- **Reporting au comité :** mensuel, sous forme d’une synthèse du planning, du budget et des risques.
+- **Points d’avancement de l’équipe :** réunion hebdomadaire chaque lundi à 10 h.
 - **Décision demandée au comité :** approbation de principe de l’enveloppe prévisionnelle de 1 076 832,40 € et autorisation d’engager la phase préparatoire, dont le budget est de 139 750,30 € réserve incluse.
 
 ## 5. Planning
@@ -85,7 +85,7 @@ Les montants reposent sur des estimations internes. Le recours à des prestatair
 - Le registre recense dix risques, évalués par probabilité et par impact sur une échelle de 1 à 5. La criticité est le produit des deux.
 - Seuils : de 15 à 25, critique ; de 8 à 14, modérée ; en dessous de 8, faible.
 - Deux risques sont critiques à ce stade : l’adoption insuffisante du produit (RS1) et les vulnérabilités informatiques (RS6).
-- Le registre est revu à chaque jalon du Gantt et au minimum toutes les \[deux semaines\].
+- Le registre est revu à chaque jalon du Gantt et au minimum toutes les deux semaines.
 
 ## 8. Communication
 
@@ -114,13 +114,13 @@ Quand un changement dans un document en affecte d’autres, ils sont mis à jour
 
 | Document | Version | Date | Statut |
 | --- | --- | --- | --- |
-| Document de cadrage | 0.2 | 13 décembre 2026 | Brouillon |
-| Plan de recherche | 0.2 | 14 décembre 2026 | Brouillon |
-| Feuille de route | 0.2 | 15 décembre 2026 | Brouillon |
-| Registre des risques | 0.2 | 17 décembre 2026 | Brouillon |
-| Communication interne | 0.2 | 18 décembre 2026 | Brouillon |
-| Diagramme de Gantt | \[version\] | \[date\] | \[statut\] |
-| Profils et compétences | \[version\] | \[date\] | \[statut\] |
-| Liste des ressources | \[version\] | \[date\] | \[statut\] |
-| Budget prévisionnel | \[version\] | \[date\] | \[statut\] |
-| Communication à la direction | \[version\] | \[date\] | \[statut\] |
+| Document de cadrage | 1.0 | 13 décembre 2026 | Finalisé |
+| Plan de recherche | 1.0 | 14 décembre 2026 | Finalisé |
+| Feuille de route | 1.0 | 15 décembre 2026 | Finalisé |
+| Registre des risques | 1.0 | 17 décembre 2026 | Finalisé |
+| Communication interne | 1.0 | 18 décembre 2026 | Finalisé |
+| Diagramme de Gantt | 1.0 | 20 décembre 2026 | Finalisé |
+| Profils et compétences | 1.0 | 9 décembre 2026 | Finalisé |
+| Liste des ressources | 1.0 | 20 décembre 2026 | Finalisé |
+| Budget prévisionnel | 1.0 | 18 décembre 2026 | Finalisé |
+| Communication à la direction | 1.0 | 9 décembre 2026 | Finalisé |

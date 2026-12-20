@@ -1,6 +1,6 @@
 # Smart Fridge : registre des risques
 
-*Version 0.2 (brouillon) · 17 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Statut : brouillon*
+*Version 1.0 (finalisé) · 17 décembre 2026 · Auteurs : Chris Tansion, Philipine Langarel · Statut : finalisé*
 
 Ce registre recense les principaux risques qui menacent la réussite du projet Smart Fridge de Homitech, avec leur probabilité, leur impact, une stratégie d’atténuation et les documents à mettre à jour si le risque se réalise. Il privilégie la pertinence à l’exhaustivité et sera révisé à chaque nouvelle information. Les identifiants RS1 à RS10 évitent toute confusion avec les ressources (R01 à R63) et les études du plan de recherche (E1 à E8).
 
@@ -41,14 +41,14 @@ Les cinq risques présentés au comité de direction (adoption, dépassement du 
 
 ## 4. Suivi et révision
 
-- Révision du registre à chaque jalon du Gantt et au minimum toutes les \[deux semaines\].
+- Révision du registre à chaque jalon du Gantt et au minimum toutes les deux semaines.
 - Tout nouveau risque est ajouté avec un identifiant, une évaluation et un responsable.
 - Si un risque modifie le planning, le budget, les ressources ou les compétences, les documents concernés sont mis à jour dans le même lot de modifications, et le changement est noté dans le journal des modifications.
 
-## 5. Liens vers les autres documents
+## 5. Documents liés
 
-- Document de cadrage : \[lien\]
-- Plan de recherche : \[lien\]
-- Feuille de route : \[lien\]
-- Diagramme de Gantt, liste des ressources et budget prévisionnel : \[lien\]
-- Profils et compétences : \[lien\]
+- Document de cadrage
+- Plan de recherche
+- Feuille de route
+- Diagramme de Gantt, liste des ressources et budget prévisionnel
+- Profils et compétences
